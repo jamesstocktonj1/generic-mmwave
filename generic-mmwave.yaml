@@ -1,0 +1,17 @@
+substitutions:
+  name: "generic-mmwave"
+  friendly_name: "Generic mmWave"
+
+esp32:
+  board: esp32-c6-devkitm-1
+  framework:
+    type: esp-idf
+    version: recommended
+
+packages:
+  ethernet: !include hardware/ethernet.yaml
+
+esphome:
+  name: ${name}
+  friendly_name: ${friendly_name}
+  name_add_mac_suffix: True
